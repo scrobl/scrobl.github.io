@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>A spot from ThereAgain</title>
+<meta property="og:title" content="A spot from ThereAgain">
+<meta property="og:description" content="Open it to see the place, or add it to your own spots.">
+<meta property="og:image" content="https://scrobl.github.io/spot/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="spot.css">
+<script src="spot.js" defer></script>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="" width="64" height="64">
+  <section id="spot" hidden>
+    <p class="small">Someone shared a spot with you</p>
+    <h1 id="title"></h1>
+    <p id="note"></p>
+    <dl id="facts"></dl>
+    <p id="cut" class="small" hidden>Part of this spot was too long for the link. The message it came in may have the rest.</p>
+    <a id="apple" class="button">Open in Apple Maps</a>
+    <a id="google" class="plain">Open in Google Maps</a>
+  </section>
+  <section id="none">
+    <h1 id="noneTitle">ThereAgain</h1>
+    <p id="noneText">Mark where you are in one press, so you can find the place again.</p>
+  </section>
+  <section class="app">
+    <h2>Keep it in ThereAgain</h2>
+    <p>Mark places in one press on iPhone and Apple Watch, and find them again. Free on the App Store.</p>
+    <a class="button second" href="https://apps.apple.com/app/id6853406120">Get ThereAgain</a>
+    <a id="open" class="plain" hidden>I have it: open this spot</a>
+  </section>
+  <p class="small foot">The spot is in the link itself. Your browser reads it, and this website never receives it. <a href="https://scrobl.github.io/thereagain-site/privacy">Privacy</a></p>
+  <noscript><p>This page needs JavaScript to read the spot in the link.</p></noscript>
+</main>
+</body>
+</html>

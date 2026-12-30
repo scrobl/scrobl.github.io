@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GZSS69ZNX8.app.thereagain"],
+        "components": [
+          { "/": "/spot/", "#": "?*", "comment": "A spot someone shared. Without one after the #, the page is only a web page." }
+        ]
+      }
+    ]
+  }
+}
